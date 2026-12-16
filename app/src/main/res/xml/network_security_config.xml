@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- Test API is served over plain HTTP only -->
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="false">dev-dep.tools.urent.tech</domain>
+    </domain-config>
+</network-security-config>
