@@ -1,4 +1,4 @@
-package urent.tech.task.ui.formater
+package urent.tech.task.domain.formater
 
 import java.text.DecimalFormat
 import java.text.DecimalFormatSymbols
