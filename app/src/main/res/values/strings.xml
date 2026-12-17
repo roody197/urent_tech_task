@@ -1,3 +1,14 @@
 <resources>
     <string name="app_name">urent-tech-task</string>
+
+    <!--List-->
+    <string name="cities_list_title">Список городов</string>
+    <string name="cities_list_search_bar_placeholder">Введите название города</string>
+
+    <!--Details-->
+    <string name="cities_details_title">Информация о городе</string>
+    <string name="cities_details_city">Город</string>
+    <string name="cities_details_country">Страна</string>
+    <string name="cities_details_population">Население</string>
+    <string name="cities_details_population_value">%1$s чел</string>
 </resources>
