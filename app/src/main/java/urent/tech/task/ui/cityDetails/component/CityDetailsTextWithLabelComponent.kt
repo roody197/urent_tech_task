@@ -13,11 +13,12 @@ import urent.tech.task.ui.theme.UrenttechtaskTheme
 
 @Composable
 internal fun CityDetailsTextWithLabelComponent(
+    modifier: Modifier = Modifier,
     label: String,
     value: String,
 ) {
     Column(
-        modifier = Modifier
+        modifier = modifier
             .fillMaxWidth()
             .padding(vertical = 10.dp)
     ) {

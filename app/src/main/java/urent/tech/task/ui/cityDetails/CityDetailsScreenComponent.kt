@@ -1,6 +1,11 @@
 package urent.tech.task.ui.cityDetails
 
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
@@ -12,6 +17,7 @@ import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
 import org.orbitmvi.orbit.compose.collectAsState
 import urent.tech.task.R
 import urent.tech.task.ui.cityDetails.component.CityDetailsTextWithLabelComponent
+import urent.tech.task.ui.component.BaseButtonComponent
 import urent.tech.task.ui.component.HeaderComponent
 import urent.tech.task.ui.theme.UrenttechtaskTheme
 
@@ -32,7 +38,7 @@ private fun CityDetailsScreen(
     state: CityDetailsState,
     onBackClick: () -> Unit,
 ) {
-    Column {
+    Column(modifier = Modifier.fillMaxSize()) {
         HeaderComponent(
             title = stringResource(R.string.cities_details_title),
             showBackButton = true,
@@ -52,6 +58,16 @@ private fun CityDetailsScreen(
                 value = stringResource(R.string.cities_details_population_value, state.population),
             )
         }
+        Spacer(modifier = Modifier.weight(1f))
+        BaseButtonComponent(
+            modifier = Modifier
+                .navigationBarsPadding()
+                .fillMaxWidth()
+                .padding(all = 16.dp)
+                .height(56.dp),
+            text = stringResource(R.string.cities_details_button_text),
+            onClick = {}
+        )
     }
 }
 

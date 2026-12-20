@@ -11,6 +11,9 @@ data class AppColors(
     val secondary: Color,
     val placeholder: Color,
     val iconPrimary: Color,
+    val accentPurple: Color,
+    val buttonPrimaryPressed: Color,
+    val buttonPrimaryText: Color,
 )
 
 internal val LightAppColors = AppColors(
@@ -19,6 +22,9 @@ internal val LightAppColors = AppColors(
     secondary = Secondary,
     placeholder = Placeholder,
     iconPrimary = IconPrimary,
+    accentPurple = AccentPurple,
+    buttonPrimaryPressed = DarkPurple,
+    buttonPrimaryText = White,
 )
 
 internal val LocalAppColors = staticCompositionLocalOf { LightAppColors }

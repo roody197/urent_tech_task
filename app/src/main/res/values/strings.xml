@@ -4,6 +4,9 @@
     <!--List-->
     <string name="cities_list_title">Список городов</string>
     <string name="cities_list_search_bar_placeholder">Введите название города</string>
+    <string name="cities_list_error_no_internet_text">Нет подключения\nк интернету</string>
+    <string name="cities_list_error_no_internet_description_text">Проверьте соединение и попробуйте\nснова. Без интернета данные\nне загрузятся</string>
+    <string name="cities_list_error_no_internet_button_text">Попробовать снова</string>
 
     <!--Details-->
     <string name="cities_details_title">Информация о городе</string>
@@ -11,4 +14,6 @@
     <string name="cities_details_country">Страна</string>
     <string name="cities_details_population">Население</string>
     <string name="cities_details_population_value">%1$s чел</string>
+    <string name="cities_details_button_text">Поиск информации о городе</string>
+
 </resources>

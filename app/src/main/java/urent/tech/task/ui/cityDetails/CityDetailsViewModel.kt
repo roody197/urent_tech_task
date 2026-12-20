@@ -7,7 +7,7 @@ import dagger.hilt.android.lifecycle.HiltViewModel
 import org.orbitmvi.orbit.ContainerHost
 import org.orbitmvi.orbit.viewmodel.container
 import urent.tech.task.ui.navigation.CityDetailsRoute
-import urent.tech.task.domain.formater.formatWithSpaces
+import urent.tech.task.domain.formatter.formatWithSpaces
 import javax.inject.Inject
 
 @HiltViewModel

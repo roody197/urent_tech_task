@@ -2,11 +2,12 @@ package urent.tech.task.ui.citiesList.component
 
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.text.input.TextFieldLineLimits
 import androidx.compose.foundation.text.input.TextFieldState
 import androidx.compose.material3.Icon
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.OutlinedTextFieldDefaults
 import androidx.compose.material3.Text
-import androidx.compose.material3.TextField
-import androidx.compose.material3.TextFieldDefaults
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
@@ -19,9 +20,12 @@ import urent.tech.task.ui.theme.AppTheme
 import urent.tech.task.ui.theme.UrenttechtaskTheme
 
 @Composable
-internal fun CitiesListSearchBarComponent(textFieldState: TextFieldState) {
-    TextField(
-        modifier = Modifier.fillMaxWidth(),
+internal fun CitiesListSearchBarComponent(
+    modifier: Modifier = Modifier,
+    textFieldState: TextFieldState,
+) {
+    OutlinedTextField(
+        modifier = modifier.fillMaxWidth(),
         state = textFieldState,
         placeholder = {
             Text(
@@ -38,14 +42,13 @@ internal fun CitiesListSearchBarComponent(textFieldState: TextFieldState) {
             )
         },
         shape = RoundedCornerShape(16.dp),
-        colors = TextFieldDefaults.colors(
-            focusedContainerColor = AppTheme.colors.gray,
+        colors = OutlinedTextFieldDefaults.colors(
+            focusedContainerColor = AppTheme.colors.background,
             unfocusedContainerColor = AppTheme.colors.gray,
-            disabledContainerColor = AppTheme.colors.gray,
-            focusedIndicatorColor = Color.Transparent,
-            unfocusedIndicatorColor = Color.Transparent,
-            disabledIndicatorColor = Color.Transparent,
+            focusedBorderColor = AppTheme.colors.accentPurple,
+            unfocusedBorderColor = Color.Transparent,
         ),
+        lineLimits = TextFieldLineLimits.SingleLine,
     )
 }
 

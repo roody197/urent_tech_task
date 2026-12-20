@@ -23,12 +23,18 @@ private val BaseTextStyle = TextStyle(
 
 @Immutable
 data class AppTypography(
+    val titleLarge: TextStyle,
     val title: TextStyle,
     val bodyMedium: TextStyle,
     val bodyRegular: TextStyle,
 )
 
 internal val DefaultAppTypography = AppTypography(
+    titleLarge = BaseTextStyle.copy(
+        fontWeight = FontWeight.SemiBold,
+        fontSize = 23.sp,
+        lineHeight = 26.sp,
+    ),
     title = BaseTextStyle.copy(
         fontWeight = FontWeight.SemiBold,
         fontSize = 19.sp,

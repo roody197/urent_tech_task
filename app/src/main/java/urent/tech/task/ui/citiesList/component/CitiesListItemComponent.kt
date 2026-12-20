@@ -23,11 +23,12 @@ import urent.tech.task.ui.theme.UrenttechtaskTheme
 
 @Composable
 internal fun CitiesListItemComponent(
+    modifier: Modifier = Modifier,
     city: City,
     onClick: () -> Unit,
 ) {
     Row(
-        modifier = Modifier
+        modifier = modifier
             .clip(RoundedCornerShape(6.dp))
             .clickable(onClick = onClick)
             .fillMaxWidth()
